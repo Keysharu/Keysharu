@@ -40,10 +40,26 @@ Llevo años con el soldador de estaño en mano, diagnosticando cortocircuitos a 
 
 ## 📡 `[ MISIÓN ACTIVA // EN QUÉ TRABAJO HOY ]`
 
-```yaml
-Current_State:
-  Active_Project_1: "Manual de Ingeniería Cognitiva (Arquitectura C.R.E.D.O. & Vacunas Anti-Alucinación)"
-  Active_Project_2: "Gatita Tech OS / Suite Táctica (GUI Cyberpunk PySide6 con HUD LainOS)"
-  Learning_Path: "Desarrollo Android Nativo (Kotlin & Jetpack) + Automatización de Agentes IA"
-  Maker_Lab: "Automatizaciones con Arduino, Digispark ATtiny85 y diseño de bancos de prueba"
-  Green_Energy: "Certificación ENAE0108 en Sistemas Solares Fotovoltaicos y Eficiencia Eléctrica"
+
+---
+
+## 📚 `[ PUBLICACIONES Y GUÍAS TÉCNICAS // TECHNICAL WRITE-UPS ]`
+
+**[ES]** Bitácora técnica completa de Raquel D. Torres (*El taller de la gatita tech*) en **[Bytes & Zarpas](https://eltallerdelagatatech.blogspot.com/)**.  
+**[EN]** Full technical log by Raquel D. Torres (*El taller de la gatita tech*) at **[Bytes & Zarpas](https://eltallerdelagatatech.blogspot.com/)**.
+
+- **[Adiós Windows en el ThinkPad W550s (Parte 1): EndeavourOS, la Cápsula de 389 Chats de Antigravity y el Flipper Zero](https://eltallerdelagatatech.blogspot.com/2026/12/adios-windows-en-el-thinkpad-w550s.html)**
+- **[Viajar en el tiempo te dejaría en el vacío: la tesis que nació programando cartas natales](https://eltallerdelagatatech.blogspot.com/2026/12/viajar-en-el-tiempo-te-dejaria-en-el.html)**
+- **[Sin especial de Doctor Who pero con Flipper One en Kickstarter](https://eltallerdelagatatech.blogspot.com/2026/12/sin-especial-de-doctor-who-pero-con.html)**
+- **[Mesa de Mezclas DJ en Python: Preescucha en Auriculares Bluetooth y Altavoces](https://eltallerdelagatatech.blogspot.com/2026/11/mesa-de-mezclas-dj-en-python-como.html)**
+- **[Montando nuestro Homelab con LGM-OS y AMD Ryzen 7](https://eltallerdelagatatech.blogspot.com/2026/11/montando-nuestro-homelab-con-lgm-os-y.html)**
+- **[10 Días en la Trinchera del Meta Global AI Hackathon (Parte 1): Meta Quest 3S a 90 FPS](https://eltallerdelagatatech.blogspot.com/2026/11/10-dias-en-la-trinchera-del-meta-global.html)**
+- **[Cuando la Nube Cae en Pleno Hackathon (Parte 2): Servidor Casero BMAX con Llama 3.2 3B](https://eltallerdelagatatech.blogspot.com/2026/11/cuando-la-nube-cae-en-pleno-hackathon.html)**
+- **[De la Pared del Salón al Bulevar NeoEclipse (Parte 3): Emisora Pirata IA 24/7 y Audio Ducking](https://eltallerdelagatatech.blogspot.com/2026/11/de-la-pared-del-salon-al-bulevar.html)**
+- **[Inyecciones de Contexto Indirectas en Agentes Autónomos](https://eltallerdelagatatech.blogspot.com/2026/10/inyecciones-de-contexto-indirectas.html)**
+- **[Domótica sin Nube con Home Assistant](https://eltallerdelagatatech.blogspot.com/2026/10/domotica-sin-nube-como-montar-una-casa.html)**
+- **[Guía Netrunner: Laboratorio de Ciberseguridad Doméstico](https://eltallerdelagatatech.blogspot.com/2026/09/guia-netrunner-como-montar-tu-propio.html)**
+- **[Recursos y Laboratorio del Taller](https://eltallerdelagatatech.blogspot.com/p/recursos-y-laboratorio.html)**
+
+---
+*Creado y mantenido por Raquel D. Torres (El taller de la gatita tech) · Created and maintained by Raquel D. Torres (El taller de la gatita tech).*
